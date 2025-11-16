@@ -18,7 +18,7 @@ cd debootstrap
 chmod +x install.sh
 sudo ./install.sh
 ```
-or with in one line
+or for quickest install run this one line
 ```
 bash <(curl -fsSL https://raw.githubusercontent.com/myckakamil/debootstrap/refs/heads/main/install.sh)
 ```
